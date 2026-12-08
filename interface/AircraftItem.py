@@ -113,7 +113,7 @@ class AircraftItem(QFrame):
         header.setStyleSheet("font-weight: bold;")
         conflictsLayout.addWidget(header)
 
-        if len(self.aircraft.conflicts) != 0:
+        if len(self.aircraft.intersections) != 0:
             for conflict in self.aircraft.intersections:
                 text = self.intersectionInformation(conflict)
                 conflictsLayout.addWidget(QLabel(text))
